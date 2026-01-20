@@ -4235,6 +4235,16 @@ export const minimaxModels = {
 		cacheWritesPrice: 0.0375,
 		cacheReadsPrice: 0.03,
 	},
+	"MiniMax-M2.2": {
+		maxTokens: 128_000,
+		contextWindow: 192_000,
+		supportsImages: false,
+		supportsPromptCache: true,
+		inputPrice: 0.3,
+		outputPrice: 1.2,
+		cacheWritesPrice: 0.0375,
+		cacheReadsPrice: 0.03,
+	},
 	"MiniMax-M2": {
 		maxTokens: 128_000,
 		contextWindow: 192_000,

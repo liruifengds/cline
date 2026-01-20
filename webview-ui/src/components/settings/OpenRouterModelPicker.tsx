@@ -76,6 +76,11 @@ export const recommendedModels = [
 
 export const freeModels = [
 	{
+		id: "minimax/minimax-m2.2",
+		description: "Latest open source model with improved performance",
+		label: "FREE",
+	},
+	{
 		id: "kwaipilot/kat-coder-pro",
 		description: "KwaiKAT's most advanced agentic coding model in the KAT-Coder series",
 		label: "FREE",
